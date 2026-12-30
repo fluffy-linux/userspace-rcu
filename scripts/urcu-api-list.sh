@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # SPDX-FileCopyrightText: 2013 IBM Corporation
 #

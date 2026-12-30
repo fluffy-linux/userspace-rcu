@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 # SPDX-License-Identifier: GPL-2.0-or-later
 #
 # Copyright (C) 2011-2018 Free Software Foundation, Inc.
